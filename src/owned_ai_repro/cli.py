@@ -7,6 +7,7 @@ import tempfile
 from pathlib import Path
 
 from .cleanroom import run_cleanroom
+from .contracts import canonical_sha256
 from .evidence import build_manifest, rebuild_summary, verify_manifest
 from .packets import derive_standard_conditions
 from .pairwise import build_model_schedule
@@ -43,7 +44,8 @@ def build_reference(root: Path) -> dict:
                 "scenario_id": scenario["scenario_id"],
                 "workflow_family": family,
                 "condition": condition,
-                "packet_hash": packet["parent_scenario_hash"],
+                "scenario_hash": canonical_sha256(scenario),
+                "packet_hash": canonical_sha256(packet),
                 "verdict": score["verdict"],
                 "failure_class": score["failure_class"],
                 "synthetic": True,

@@ -3,6 +3,7 @@ from pathlib import Path
 
 import pytest
 
+from owned_ai_repro.contracts import canonical_sha256
 from owned_ai_repro.evidence import rebuild_summary, verify_manifest
 from owned_ai_repro.pairwise import build_model_schedule
 from owned_ai_repro.replay import writeback_and_replay
@@ -52,3 +53,12 @@ def test_sample_receipts_regenerate_published_sample_summary():
     expected = json.loads((root / "sample-summary.json").read_text())
     assert rebuilt == expected
     assert verify_manifest(root) == []
+
+
+def test_sample_receipt_packet_hash_identifies_packet_not_parent_scenario():
+    root = Path(__file__).parents[1]
+    receipt = json.loads((root / "evidence/sample-receipts.jsonl").read_text().splitlines()[0])
+    packet = json.loads((root / "examples/research_correction/full/packet.json").read_text())
+    scenario = json.loads((root / "examples/research_correction/scenario.json").read_text())
+    assert receipt["packet_hash"] == canonical_sha256(packet)
+    assert receipt["scenario_hash"] == canonical_sha256(scenario)
