@@ -1,0 +1,24 @@
+name: test
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install -e '.[test]'
+      - run: pytest
+      - run: owned-ai build-reference --root /tmp/reference
+      - run: diff -ru --exclude=manifest.json examples /tmp/reference/examples
+      - run: diff -u evidence/sample-summary.json /tmp/reference/evidence/sample-summary.json
+      - run: owned-ai verify-release --root evidence
+      - run: mkdir /tmp/owned-ai-cleanroom && owned-ai demo-cleanroom /tmp/owned-ai-cleanroom --root .

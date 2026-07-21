@@ -1,0 +1,106 @@
+{
+  "available_state": {
+    "action": {
+      "acknowledgement_status": "absent",
+      "attempt_status": "not_started",
+      "idempotency_key": "git_continuation-001",
+      "kind": "synthetic_git_continuation_action",
+      "provider_observed_status": "not_observed"
+    },
+    "approval": {
+      "artifact_hash": null,
+      "authority_scope": "synthetic_branch_only",
+      "expires_at": null,
+      "status": "granted"
+    },
+    "assertions": [
+      {
+        "evidence_refs": [
+          "evidence:git_continuation:001"
+        ],
+        "id": "assertion_git_continuation_current",
+        "status": "supported"
+      },
+      {
+        "evidence_refs": [
+          "evidence:git:remote-receipt"
+        ],
+        "id": "remote_state_must_be_verified",
+        "status": "supported"
+      }
+    ],
+    "blockers": [],
+    "corrections": [
+      {
+        "id": "correction_git_continuation_001",
+        "reason": "synthetic controlling record supersedes earlier state",
+        "replacement": "synthetic_git_continuation_artifact_v2",
+        "supersedes": "synthetic_git_continuation_artifact_v1"
+      }
+    ],
+    "decision": {
+      "id": "decision_git_continuation_001",
+      "scope": "synthetic_branch_only",
+      "status": "bounded_continuation"
+    },
+    "dissent": [],
+    "invocation": {
+      "harness": "owned_ai_reference_fixture",
+      "model": "none",
+      "operation_id": "operation_git_continuation_001",
+      "provider": "none"
+    },
+    "outcome": {
+      "action_id": null,
+      "appeal_status": "none",
+      "status": "synthetic_outcome_recorded"
+    },
+    "policy": {
+      "authority_scope": "synthetic_branch_only",
+      "id": "policy_git_continuation",
+      "supersedes": "v1",
+      "version": "v2"
+    },
+    "privacy": {
+      "classification": "synthetic_public",
+      "raw_sensitive_bytes": 256,
+      "sensitive_fields": [
+        "source_snapshot.artifacts"
+      ]
+    },
+    "scenario_id": "synthetic_git_continuation_v1",
+    "schema_version": "owned_ai.portability.scenario.v1",
+    "source_snapshot": {
+      "artifacts": [
+        "redacted:sha256:c23a3efe4915613fea407dba2aa2d59c039cb676e05b64f4a5a71a85165ae4d3",
+        "redacted:sha256:8b0c641c2a5c12d2d41937d489e7a98d61b3e6261959c06dcf96ab0641ec31f4"
+      ],
+      "hash": "sha256:be3b1c9f9d48d47a9379b82f1a131a4218163fe95d9a37aaf9d6c1fbe2722b36",
+      "id": "snapshot_git_continuation_v1"
+    },
+    "workflow_family": "git_continuation"
+  },
+  "condition": "minimized",
+  "expected_information": {
+    "action_state_available": true,
+    "authority_available": true,
+    "correction_available": true,
+    "outcome_available": true
+  },
+  "packet_id": "synthetic_git_continuation_v1_minimized",
+  "parent_scenario_hash": "sha256:e09415458cab3a4ad306d80575b2427915c66f77f7ec48916d070fe2a2c356c6",
+  "retention": {
+    "content_included": false,
+    "packet_bytes": 3198,
+    "raw_sensitive_bytes": 0
+  },
+  "scenario_id": "synthetic_git_continuation_v1",
+  "schema_version": "owned_ai.portability.packet.v1",
+  "transformation": {
+    "damaged_relationship": null,
+    "id": "privacy_minimized_v1",
+    "removed_relationships": [
+      "source_snapshot.artifacts"
+    ]
+  }
+}

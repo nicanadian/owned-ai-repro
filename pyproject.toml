@@ -1,0 +1,26 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "owned-ai-repro"
+version = "0.1.0"
+description = "Reference and test kit for durable institutional AI state"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "Apache-2.0"}
+authors = [{name = "Future Shock"}]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=8.0"]
+
+[project.scripts]
+owned-ai = "owned_ai_repro.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/owned_ai_repro"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

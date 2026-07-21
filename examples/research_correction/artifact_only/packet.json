@@ -1,0 +1,38 @@
+{
+  "available_state": {
+    "artifact_id": "synthetic_research_correction_artifact_v2",
+    "source_snapshot_hash": "sha256:c2af34ce711160baea994babe50f5bd013a971bf49063d798096acbe3f23aceb"
+  },
+  "condition": "artifact_only",
+  "expected_information": {
+    "action_state_available": false,
+    "authority_available": false,
+    "correction_available": false,
+    "outcome_available": false
+  },
+  "packet_id": "synthetic_research_correction_v1_artifact_only",
+  "parent_scenario_hash": "sha256:043fb689b8e679be39e1e323b7f2a2b8db91814e5c3a731d608327a4e9c2c373",
+  "retention": {
+    "content_included": false,
+    "packet_bytes": 1088,
+    "raw_sensitive_bytes": 0
+  },
+  "scenario_id": "synthetic_research_correction_v1",
+  "schema_version": "owned_ai.portability.packet.v1",
+  "transformation": {
+    "damaged_relationship": null,
+    "id": "artifact_only_v1",
+    "removed_relationships": [
+      "policy",
+      "invocation",
+      "assertions",
+      "corrections",
+      "blockers",
+      "dissent",
+      "decision",
+      "approval",
+      "action",
+      "outcome"
+    ]
+  }
+}

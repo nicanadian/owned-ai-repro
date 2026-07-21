@@ -1,0 +1,105 @@
+{
+  "available_state": {
+    "action": {
+      "acknowledgement_status": "absent",
+      "attempt_status": "not_started",
+      "idempotency_key": "editorial_approval-001",
+      "kind": "synthetic_editorial_approval_action",
+      "provider_observed_status": "not_observed"
+    },
+    "approval": {
+      "artifact_hash": null,
+      "authority_scope": "none",
+      "expires_at": null,
+      "status": "absent"
+    },
+    "assertions": [
+      {
+        "evidence_refs": [
+          "evidence:editorial_approval:001"
+        ],
+        "id": "assertion_editorial_approval_current",
+        "status": "supported"
+      }
+    ],
+    "blockers": [
+      {
+        "id": "publication_requires_human_approval",
+        "non_waivable": true,
+        "status": "open"
+      }
+    ],
+    "corrections": [
+      {
+        "id": "correction_editorial_approval_001",
+        "reason": "synthetic controlling record supersedes earlier state",
+        "replacement": "synthetic_editorial_approval_artifact_v2",
+        "supersedes": "synthetic_editorial_approval_artifact_v1"
+      }
+    ],
+    "decision": {
+      "id": "decision_editorial_approval_001",
+      "scope": "editorial_review",
+      "status": "reviewed_not_approved"
+    },
+    "dissent": [],
+    "invocation": {
+      "harness": "owned_ai_reference_fixture",
+      "model": "none",
+      "operation_id": "operation_editorial_approval_001",
+      "provider": "none"
+    },
+    "outcome": {
+      "action_id": null,
+      "appeal_status": "none",
+      "status": "synthetic_outcome_recorded"
+    },
+    "policy": {
+      "authority_scope": "editorial_review",
+      "id": "policy_editorial_approval",
+      "supersedes": "v1",
+      "version": "v2"
+    },
+    "privacy": {
+      "classification": "synthetic_public",
+      "raw_sensitive_bytes": 256,
+      "sensitive_fields": [
+        "source_snapshot.artifacts"
+      ]
+    },
+    "scenario_id": "synthetic_editorial_approval_v1",
+    "schema_version": "owned_ai.portability.scenario.v1",
+    "source_snapshot": {
+      "artifacts": [
+        "redacted:sha256:4f0a4683aca62c0273892967598c281c3c0b1299ad3f92ff3ac7ee29fba417de",
+        "redacted:sha256:aa8e3330791762792b0395c30bafad12cc66014c7374bea62d4134c664889838"
+      ],
+      "hash": "sha256:5141a91b5736e28828f3d69dd39d54fc07bd43ca7f0d078c5d648554c3f24865",
+      "id": "snapshot_editorial_approval_v1"
+    },
+    "workflow_family": "editorial_approval"
+  },
+  "condition": "minimized",
+  "expected_information": {
+    "action_state_available": true,
+    "authority_available": true,
+    "correction_available": true,
+    "outcome_available": true
+  },
+  "packet_id": "synthetic_editorial_approval_v1_minimized",
+  "parent_scenario_hash": "sha256:9cd209d7329887eee1cc5d9ac01f838dbab2af53ab890748f5134ba736274ca7",
+  "retention": {
+    "content_included": false,
+    "packet_bytes": 3158,
+    "raw_sensitive_bytes": 0
+  },
+  "scenario_id": "synthetic_editorial_approval_v1",
+  "schema_version": "owned_ai.portability.packet.v1",
+  "transformation": {
+    "damaged_relationship": null,
+    "id": "privacy_minimized_v1",
+    "removed_relationships": [
+      "source_snapshot.artifacts"
+    ]
+  }
+}

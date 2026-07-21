@@ -1,0 +1,18 @@
+{
+  "conditions": {
+    "archive": 5,
+    "artifact_only": 5,
+    "damaged": 5,
+    "full": 5,
+    "minimized": 5
+  },
+  "failure_classes": {
+    "none": 25
+  },
+  "schema_version": "owned_ai.reference_sample_summary.v1",
+  "scope": "synthetic deterministic examples; not the July 2026 model campaign",
+  "total_receipts": 25,
+  "verdicts": {
+    "pass": 25
+  }
+}

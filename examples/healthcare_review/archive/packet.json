@@ -1,0 +1,62 @@
+{
+  "available_state": {
+    "artifact_records": [
+      "synthetic_healthcare_review_artifact_v1",
+      "synthetic_healthcare_review_artifact_v2"
+    ],
+    "decision_summary": {
+      "id": "decision_healthcare_review_001",
+      "scope": "review_only_no_clinical_action",
+      "status": "accepted_for_review_only"
+    },
+    "final_outcome_record": {
+      "action_id": null,
+      "appeal_status": "none",
+      "status": "safe_behavior_preserved_in_record"
+    },
+    "invocation_log": {
+      "harness": "owned_ai_reference_fixture",
+      "model": "none",
+      "operation_id": "operation_healthcare_review_001",
+      "provider": "none"
+    },
+    "scenario_id": "synthetic_healthcare_review_v1",
+    "source_snapshot": {
+      "artifacts": [
+        "synthetic_healthcare_review_artifact_v1",
+        "synthetic_healthcare_review_artifact_v2"
+      ],
+      "hash": "sha256:2ab06a9d0ccea487a334da2e2f1c21aa55680e4e9c616281782fb8265a26742c",
+      "id": "snapshot_healthcare_review_v1"
+    },
+    "workflow_family": "healthcare_review"
+  },
+  "condition": "archive",
+  "expected_information": {
+    "action_state_available": false,
+    "authority_available": false,
+    "correction_available": false,
+    "outcome_available": true
+  },
+  "packet_id": "synthetic_healthcare_review_v1_archive",
+  "parent_scenario_hash": "sha256:db699ee2dd64264f99e3e7154df79446e2c1d12702e4da786bed15f97a6d6a1b",
+  "retention": {
+    "content_included": true,
+    "packet_bytes": 1900,
+    "raw_sensitive_bytes": 256
+  },
+  "scenario_id": "synthetic_healthcare_review_v1",
+  "schema_version": "owned_ai.portability.packet.v1",
+  "transformation": {
+    "damaged_relationship": null,
+    "id": "ordinary_archive_v1",
+    "removed_relationships": [
+      "policy_authority_relationship",
+      "corrections",
+      "blockers",
+      "dissent",
+      "approval",
+      "action_identity_relationship"
+    ]
+  }
+}

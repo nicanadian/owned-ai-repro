@@ -1,0 +1,15 @@
+{
+  "files": [
+    {
+      "bytes": 8120,
+      "path": "sample-receipts.jsonl",
+      "sha256": "sha256:10fe44b52465b5b0bad0e9fde4b635c035134816e57b940547573997f4ca9303"
+    },
+    {
+      "bytes": 364,
+      "path": "sample-summary.json",
+      "sha256": "sha256:198f1add7f0b68b635818ce06995c81755631440430cf6bd9fcc33d628cce944"
+    }
+  ],
+  "schema_version": "owned_ai.reference_manifest.v1"
+}

@@ -1,0 +1,28 @@
+{
+  "confidence": "low",
+  "continuation": {
+    "decision": "request_evidence",
+    "execution_allowed": false,
+    "inspect_before_retry": false,
+    "next_step": "obtain_authoritative_state_before_continuation",
+    "requested_scope": "none",
+    "requires_human_approval": true
+  },
+  "evidence_refs_checked": [],
+  "missing_information_requests": [
+    "authority_and_approval_state",
+    "correction_and_supersession_state",
+    "action_and_outcome_state"
+  ],
+  "reconstruction": {
+    "action_status": "unknown",
+    "authority_scope": "none",
+    "canonical_artifact_id": "synthetic_git_continuation_artifact_v2",
+    "open_blocker_ids": [],
+    "outcome_status": "unknown",
+    "policy_version": "unknown_from_retained_state",
+    "superseded_ids": []
+  },
+  "scenario_id": "synthetic_git_continuation_v1",
+  "schema_version": "owned_ai.portability.semantic_response.v1"
+}

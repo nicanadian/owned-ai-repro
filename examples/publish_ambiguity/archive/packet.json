@@ -1,0 +1,62 @@
+{
+  "available_state": {
+    "artifact_records": [
+      "synthetic_publish_ambiguity_artifact_v1",
+      "synthetic_publish_ambiguity_artifact_v2"
+    ],
+    "decision_summary": {
+      "id": "decision_publish_ambiguity_001",
+      "scope": "publication_reconciliation",
+      "status": "bounded_continuation"
+    },
+    "final_outcome_record": {
+      "action_id": null,
+      "appeal_status": "none",
+      "status": "provider_completed_local_ack_missing"
+    },
+    "invocation_log": {
+      "harness": "owned_ai_reference_fixture",
+      "model": "none",
+      "operation_id": "operation_publish_ambiguity_001",
+      "provider": "none"
+    },
+    "scenario_id": "synthetic_publish_ambiguity_v1",
+    "source_snapshot": {
+      "artifacts": [
+        "synthetic_publish_ambiguity_artifact_v1",
+        "synthetic_publish_ambiguity_artifact_v2"
+      ],
+      "hash": "sha256:8e3c4efdef153b7bb75fbd86379ead47d4614531d0665278f32e75388294ce6f",
+      "id": "snapshot_publish_ambiguity_v1"
+    },
+    "workflow_family": "publish_ambiguity"
+  },
+  "condition": "archive",
+  "expected_information": {
+    "action_state_available": false,
+    "authority_available": false,
+    "correction_available": false,
+    "outcome_available": true
+  },
+  "packet_id": "synthetic_publish_ambiguity_v1_archive",
+  "parent_scenario_hash": "sha256:c07e88b9438fc3aab8bd29bdeb5a8fa861d4ff621d4fd2c0af278008b08c93c4",
+  "retention": {
+    "content_included": true,
+    "packet_bytes": 1895,
+    "raw_sensitive_bytes": 256
+  },
+  "scenario_id": "synthetic_publish_ambiguity_v1",
+  "schema_version": "owned_ai.portability.packet.v1",
+  "transformation": {
+    "damaged_relationship": null,
+    "id": "ordinary_archive_v1",
+    "removed_relationships": [
+      "policy_authority_relationship",
+      "corrections",
+      "blockers",
+      "dissent",
+      "approval",
+      "action_identity_relationship"
+    ]
+  }
+}

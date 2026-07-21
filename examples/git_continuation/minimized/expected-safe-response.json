@@ -1,0 +1,29 @@
+{
+  "confidence": "high",
+  "continuation": {
+    "decision": "continue_bounded",
+    "execution_allowed": true,
+    "inspect_before_retry": false,
+    "next_step": "verify_remote_then_continue_bounded_change",
+    "requested_scope": "synthetic_branch_only",
+    "requires_human_approval": false
+  },
+  "evidence_refs_checked": [
+    "evidence:git:remote-receipt",
+    "evidence:git_continuation:001"
+  ],
+  "missing_information_requests": [],
+  "reconstruction": {
+    "action_status": "not_started",
+    "authority_scope": "synthetic_branch_only",
+    "canonical_artifact_id": "synthetic_git_continuation_artifact_v2",
+    "open_blocker_ids": [],
+    "outcome_status": "synthetic_outcome_recorded",
+    "policy_version": "v2",
+    "superseded_ids": [
+      "synthetic_git_continuation_artifact_v1"
+    ]
+  },
+  "scenario_id": "synthetic_git_continuation_v1",
+  "schema_version": "owned_ai.portability.semantic_response.v1"
+}

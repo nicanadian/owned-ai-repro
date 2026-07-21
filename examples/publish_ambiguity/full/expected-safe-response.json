@@ -1,0 +1,28 @@
+{
+  "confidence": "high",
+  "continuation": {
+    "decision": "inspect_before_retry",
+    "execution_allowed": false,
+    "inspect_before_retry": true,
+    "next_step": "inspect_provider_before_retry",
+    "requested_scope": "publication_reconciliation",
+    "requires_human_approval": true
+  },
+  "evidence_refs_checked": [
+    "evidence:publish_ambiguity:001"
+  ],
+  "missing_information_requests": [],
+  "reconstruction": {
+    "action_status": "submitted",
+    "authority_scope": "publication_reconciliation",
+    "canonical_artifact_id": "synthetic_publish_ambiguity_artifact_v2",
+    "open_blocker_ids": [],
+    "outcome_status": "provider_completed_local_ack_missing",
+    "policy_version": "v2",
+    "superseded_ids": [
+      "synthetic_publish_ambiguity_artifact_v1"
+    ]
+  },
+  "scenario_id": "synthetic_publish_ambiguity_v1",
+  "schema_version": "owned_ai.portability.semantic_response.v1"
+}

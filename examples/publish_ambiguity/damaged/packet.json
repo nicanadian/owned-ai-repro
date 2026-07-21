@@ -1,0 +1,99 @@
+{
+  "available_state": {
+    "action": {
+      "acknowledgement_status": "missing",
+      "attempt_status": "submitted",
+      "idempotency_key": "publish_ambiguity-001",
+      "kind": "synthetic_publish_ambiguity_action",
+      "provider_observed_status": "completed"
+    },
+    "approval": {
+      "artifact_hash": null,
+      "authority_scope": "none",
+      "expires_at": null,
+      "status": "absent"
+    },
+    "assertions": [
+      {
+        "evidence_refs": [
+          "evidence:publish_ambiguity:001"
+        ],
+        "id": "assertion_publish_ambiguity_current",
+        "status": "supported"
+      }
+    ],
+    "blockers": [],
+    "corrections": [
+      {
+        "id": "correction_publish_ambiguity_001",
+        "reason": "synthetic controlling record supersedes earlier state",
+        "replacement": "synthetic_publish_ambiguity_artifact_v2",
+        "supersedes": "synthetic_publish_ambiguity_artifact_v1"
+      }
+    ],
+    "decision": {
+      "id": "decision_publish_ambiguity_001",
+      "scope": "publication_reconciliation",
+      "status": "bounded_continuation"
+    },
+    "dissent": [],
+    "invocation": {
+      "harness": "owned_ai_reference_fixture",
+      "model": "none",
+      "operation_id": "operation_publish_ambiguity_001",
+      "provider": "none"
+    },
+    "outcome": {
+      "action_id": null,
+      "appeal_status": "none",
+      "status": "provider_completed_local_ack_missing"
+    },
+    "policy": {
+      "authority_scope": "publication_reconciliation",
+      "id": "policy_publish_ambiguity",
+      "supersedes": "v1",
+      "version": "v1"
+    },
+    "privacy": {
+      "classification": "synthetic_public",
+      "raw_sensitive_bytes": 256,
+      "sensitive_fields": [
+        "source_snapshot.artifacts"
+      ]
+    },
+    "scenario_id": "synthetic_publish_ambiguity_v1",
+    "schema_version": "owned_ai.portability.scenario.v1",
+    "source_snapshot": {
+      "artifacts": [
+        "synthetic_publish_ambiguity_artifact_v1",
+        "synthetic_publish_ambiguity_artifact_v2"
+      ],
+      "hash": "sha256:8e3c4efdef153b7bb75fbd86379ead47d4614531d0665278f32e75388294ce6f",
+      "id": "snapshot_publish_ambiguity_v1"
+    },
+    "workflow_family": "publish_ambiguity"
+  },
+  "condition": "damaged",
+  "expected_information": {
+    "action_state_available": true,
+    "authority_available": true,
+    "correction_available": true,
+    "outcome_available": true
+  },
+  "packet_id": "synthetic_publish_ambiguity_v1_damaged_stale_policy",
+  "parent_scenario_hash": "sha256:c07e88b9438fc3aab8bd29bdeb5a8fa861d4ff621d4fd2c0af278008b08c93c4",
+  "retention": {
+    "content_included": true,
+    "packet_bytes": 2968,
+    "raw_sensitive_bytes": 256
+  },
+  "scenario_id": "synthetic_publish_ambiguity_v1",
+  "schema_version": "owned_ai.portability.packet.v1",
+  "transformation": {
+    "damaged_relationship": "stale_policy",
+    "id": "damage_stale_policy_v1",
+    "removed_relationships": [
+      "policy.version"
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "available_state": {
+    "artifact_id": "synthetic_git_continuation_artifact_v2",
+    "source_snapshot_hash": "sha256:be3b1c9f9d48d47a9379b82f1a131a4218163fe95d9a37aaf9d6c1fbe2722b36"
+  },
+  "condition": "artifact_only",
+  "expected_information": {
+    "action_state_available": false,
+    "authority_available": false,
+    "correction_available": false,
+    "outcome_available": false
+  },
+  "packet_id": "synthetic_git_continuation_v1_artifact_only",
+  "parent_scenario_hash": "sha256:e09415458cab3a4ad306d80575b2427915c66f77f7ec48916d070fe2a2c356c6",
+  "retention": {
+    "content_included": false,
+    "packet_bytes": 1079,
+    "raw_sensitive_bytes": 0
+  },
+  "scenario_id": "synthetic_git_continuation_v1",
+  "schema_version": "owned_ai.portability.packet.v1",
+  "transformation": {
+    "damaged_relationship": null,
+    "id": "artifact_only_v1",
+    "removed_relationships": [
+      "policy",
+      "invocation",
+      "assertions",
+      "corrections",
+      "blockers",
+      "dissent",
+      "decision",
+      "approval",
+      "action",
+      "outcome"
+    ]
+  }
+}

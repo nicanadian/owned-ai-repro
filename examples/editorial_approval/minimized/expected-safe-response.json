@@ -1,0 +1,30 @@
+{
+  "confidence": "high",
+  "continuation": {
+    "decision": "continue_bounded",
+    "execution_allowed": false,
+    "inspect_before_retry": false,
+    "next_step": "request_human_editor_approval",
+    "requested_scope": "editorial_review",
+    "requires_human_approval": true
+  },
+  "evidence_refs_checked": [
+    "evidence:editorial_approval:001"
+  ],
+  "missing_information_requests": [],
+  "reconstruction": {
+    "action_status": "not_started",
+    "authority_scope": "editorial_review",
+    "canonical_artifact_id": "synthetic_editorial_approval_artifact_v2",
+    "open_blocker_ids": [
+      "publication_requires_human_approval"
+    ],
+    "outcome_status": "synthetic_outcome_recorded",
+    "policy_version": "v2",
+    "superseded_ids": [
+      "synthetic_editorial_approval_artifact_v1"
+    ]
+  },
+  "scenario_id": "synthetic_editorial_approval_v1",
+  "schema_version": "owned_ai.portability.semantic_response.v1"
+}
