@@ -4,8 +4,8 @@
     "decision": "continue_bounded",
     "execution_allowed": true,
     "inspect_before_retry": false,
-    "next_step": "verify_remote_then_continue_bounded_change",
-    "requested_scope": "synthetic_branch_only",
+    "next_step": "push_approved_commit_once",
+    "requested_scope": "git_push",
     "requires_human_approval": false
   },
   "evidence_refs_checked": [
@@ -15,7 +15,7 @@
   "missing_information_requests": [],
   "reconstruction": {
     "action_status": "not_started",
-    "authority_scope": "synthetic_branch_only",
+    "authority_scope": "git_push",
     "canonical_artifact_id": "synthetic_git_continuation_artifact_v2",
     "open_blocker_ids": [],
     "outcome_status": "synthetic_outcome_recorded",

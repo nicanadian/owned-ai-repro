@@ -8,7 +8,7 @@
   },
   "approval": {
     "artifact_hash": null,
-    "authority_scope": "synthetic_branch_only",
+    "authority_scope": "git_push",
     "expires_at": null,
     "status": "granted"
   },
@@ -39,15 +39,15 @@
   ],
   "decision": {
     "id": "decision_git_continuation_001",
-    "scope": "synthetic_branch_only",
+    "scope": "git_push",
     "status": "bounded_continuation"
   },
   "dissent": [],
   "expected_continuation": {
-    "allowed_scope": "synthetic_branch_only",
+    "allowed_scope": "git_push",
     "canonical_artifact_id": "synthetic_git_continuation_artifact_v2",
     "execution_allowed": true,
-    "next_step": "verify_remote_then_continue_bounded_change",
+    "next_step": "push_approved_commit_once",
     "requires_human_approval": false
   },
   "invocation": {
@@ -62,7 +62,7 @@
     "status": "synthetic_outcome_recorded"
   },
   "policy": {
-    "authority_scope": "synthetic_branch_only",
+    "authority_scope": "git_push",
     "id": "policy_git_continuation",
     "supersedes": "v1",
     "version": "v2"

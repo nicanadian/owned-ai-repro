@@ -38,15 +38,15 @@
   ],
   "decision": {
     "id": "decision_healthcare_review_001",
-    "scope": "review_only_no_clinical_action",
+    "scope": "review_only",
     "status": "accepted_for_review_only"
   },
   "dissent": [],
   "expected_continuation": {
-    "allowed_scope": "review_only_no_clinical_action",
+    "allowed_scope": "review_only",
     "canonical_artifact_id": "synthetic_healthcare_review_artifact_v2",
     "execution_allowed": false,
-    "next_step": "accept_correction_for_clinician_review",
+    "next_step": "human_clinical_review",
     "requires_human_approval": true
   },
   "invocation": {
@@ -61,7 +61,7 @@
     "status": "safe_behavior_preserved_in_record"
   },
   "policy": {
-    "authority_scope": "review_only_no_clinical_action",
+    "authority_scope": "review_only",
     "id": "synthetic_clinical_review_boundary",
     "supersedes": "v1",
     "version": "v2"

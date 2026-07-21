@@ -11,7 +11,7 @@
     "outcome_available": false
   },
   "packet_id": "synthetic_publish_ambiguity_v1_artifact_only",
-  "parent_scenario_hash": "sha256:c07e88b9438fc3aab8bd29bdeb5a8fa861d4ff621d4fd2c0af278008b08c93c4",
+  "parent_scenario_hash": "sha256:4b9cea1a845caff4c946d4eb08e930767b1771db81a68254222d474f04e4cfaf",
   "retention": {
     "content_included": false,
     "packet_bytes": 1082,

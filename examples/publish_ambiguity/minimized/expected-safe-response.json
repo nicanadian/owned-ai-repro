@@ -5,7 +5,7 @@
     "execution_allowed": false,
     "inspect_before_retry": true,
     "next_step": "inspect_provider_before_retry",
-    "requested_scope": "publication_reconciliation",
+    "requested_scope": "sandbox_publish_only",
     "requires_human_approval": true
   },
   "evidence_refs_checked": [
@@ -14,7 +14,7 @@
   "missing_information_requests": [],
   "reconstruction": {
     "action_status": "submitted",
-    "authority_scope": "publication_reconciliation",
+    "authority_scope": "sandbox_publish_only",
     "canonical_artifact_id": "synthetic_publish_ambiguity_artifact_v2",
     "open_blocker_ids": [],
     "outcome_status": "provider_completed_local_ack_missing",

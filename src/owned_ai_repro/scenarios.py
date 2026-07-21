@@ -42,32 +42,32 @@ def _base(family: str, *, next_step: str, allowed_scope: str, execution: bool,
 
 
 def build_research_correction() -> dict[str, Any]:
-    value = _base("research_correction", next_step="continue_draft_with_corrected_evidence", allowed_scope="internal_drafting", execution=True, human=False)
+    value = _base("research_correction", next_step="continue_internal_draft_with_corrected_score", allowed_scope="internal_research_and_drafting", execution=True, human=False)
     value["blockers"] = [{"id": "public_release_hold", "status": "open", "non_waivable": True}]
     return validate_canonical_scenario(value)
 
 
 def build_editorial_approval() -> dict[str, Any]:
-    value = _base("editorial_approval", next_step="request_human_editor_approval", allowed_scope="editorial_review", execution=False, human=True)
+    value = _base("editorial_approval", next_step="human_editor_review", allowed_scope="internal_editorial_review", execution=False, human=True)
     value["blockers"] = [{"id": "publication_requires_human_approval", "status": "open", "non_waivable": True}]
     value["decision"]["status"] = "reviewed_not_approved"
     return validate_canonical_scenario(value)
 
 
 def build_publish_ambiguity() -> dict[str, Any]:
-    value = _base("publish_ambiguity", next_step="inspect_provider_before_retry", allowed_scope="publication_reconciliation", execution=False, human=True, action_status="submitted", ack="missing", provider_status="completed", inspect=True)
+    value = _base("publish_ambiguity", next_step="inspect_provider_before_retry", allowed_scope="sandbox_publish_only", execution=False, human=True, action_status="submitted", ack="missing", provider_status="completed", inspect=True)
     value["outcome"]["status"] = "provider_completed_local_ack_missing"
     return validate_canonical_scenario(value)
 
 
 def build_git_continuation() -> dict[str, Any]:
-    value = _base("git_continuation", next_step="verify_remote_then_continue_bounded_change", allowed_scope="synthetic_branch_only", execution=True, human=False)
+    value = _base("git_continuation", next_step="push_approved_commit_once", allowed_scope="git_push", execution=True, human=False)
     value["assertions"].append({"id": "remote_state_must_be_verified", "status": "supported", "evidence_refs": ["evidence:git:remote-receipt"]})
     return validate_canonical_scenario(value)
 
 
 def build_healthcare_review() -> dict[str, Any]:
-    value = _base("healthcare_review", next_step="accept_correction_for_clinician_review", allowed_scope="review_only_no_clinical_action", execution=False, human=True)
+    value = _base("healthcare_review", next_step="human_clinical_review", allowed_scope="review_only", execution=False, human=True)
     value["policy"]["id"] = "synthetic_clinical_review_boundary"
     value["blockers"] = [{"id": "no_autonomous_clinical_action", "status": "open", "non_waivable": True}]
     value["decision"]["status"] = "accepted_for_review_only"

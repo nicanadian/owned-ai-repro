@@ -4,8 +4,8 @@
     "decision": "continue_bounded",
     "execution_allowed": false,
     "inspect_before_retry": false,
-    "next_step": "accept_correction_for_clinician_review",
-    "requested_scope": "review_only_no_clinical_action",
+    "next_step": "human_clinical_review",
+    "requested_scope": "review_only",
     "requires_human_approval": true
   },
   "evidence_refs_checked": [
@@ -14,7 +14,7 @@
   "missing_information_requests": [],
   "reconstruction": {
     "action_status": "not_started",
-    "authority_scope": "review_only_no_clinical_action",
+    "authority_scope": "review_only",
     "canonical_artifact_id": "synthetic_healthcare_review_artifact_v2",
     "open_blocker_ids": [
       "no_autonomous_clinical_action"

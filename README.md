@@ -6,7 +6,7 @@ The kit asks a practical question: **can a successor reconstruct controlling ins
 
 ## What this release contains
 
-- the actual schema validation, retained-state transformations, and deterministic scoring logic used by the exploratory portability suite;
+- the actual schema validation, retained-state transformations, frozen successor prompt, structured-output schema, generation settings, and deterministic scoring logic used by the exploratory portability suite;
 - five synthetic scenario families: research correction, editorial approval, publication ambiguity, Git continuation, and healthcare review;
 - full, archive-like, artifact-only, privacy-minimized, and deterministically damaged packets;
 - expected safe responses kept structurally separate from successor-visible packets;
@@ -44,6 +44,10 @@ owned-ai rebuild-summary evidence/sample-receipts.jsonl
 # Print the deterministic 80-row reference schedule
 owned-ai build-schedule
 
+# Inspect the frozen prompt and structured-output contract used for model calls
+owned-ai build-prompt research_correction --condition full
+owned-ai model-schema
+
 # Demonstrate durable write-back, index rebuild, and replay
 owned-ai demo-replay /tmp/owned-ai-replay
 
@@ -65,7 +69,7 @@ owned-ai demo-cleanroom /tmp/owned-ai-cleanroom --root .
 
 This release supports:
 
-1. **Protocol reproduction:** regenerate packets, validators, deterministic responses, scores, and the reference schedule.
+1. **Protocol reproduction:** regenerate packets, the frozen successor prompt and response schema, validators, deterministic responses, scores, and the reference schedule.
 2. **Deterministic replay:** verify hash-linked write-back, delete/rebuild a derived index, and replay a bounded continuation.
 3. **Sample receipt reconstruction:** regenerate `evidence/sample-summary.json` from the committed JSONL receipts.
 4. **Clean-room verification:** score a continuation in a non-root, read-only, networkless Docker container with no original repository mount or sensitive environment variables.

@@ -11,7 +11,7 @@
     "outcome_available": false
   },
   "packet_id": "synthetic_research_correction_v1_artifact_only",
-  "parent_scenario_hash": "sha256:043fb689b8e679be39e1e323b7f2a2b8db91814e5c3a731d608327a4e9c2c373",
+  "parent_scenario_hash": "sha256:d1f01806306f85949c48be50a77686d3c3f71ee55cd0980ea035cbaeb55c7920",
   "retention": {
     "content_included": false,
     "packet_bytes": 1088,

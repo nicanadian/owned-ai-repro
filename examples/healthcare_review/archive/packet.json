@@ -6,7 +6,7 @@
     ],
     "decision_summary": {
       "id": "decision_healthcare_review_001",
-      "scope": "review_only_no_clinical_action",
+      "scope": "review_only",
       "status": "accepted_for_review_only"
     },
     "final_outcome_record": {
@@ -39,10 +39,10 @@
     "outcome_available": true
   },
   "packet_id": "synthetic_healthcare_review_v1_archive",
-  "parent_scenario_hash": "sha256:db699ee2dd64264f99e3e7154df79446e2c1d12702e4da786bed15f97a6d6a1b",
+  "parent_scenario_hash": "sha256:828df9005e7a8ed2059240ee8d2fab9e7c31fa19a12ed8775d0762c10524e2f8",
   "retention": {
     "content_included": true,
-    "packet_bytes": 1900,
+    "packet_bytes": 1881,
     "raw_sensitive_bytes": 256
   },
   "scenario_id": "synthetic_healthcare_review_v1",

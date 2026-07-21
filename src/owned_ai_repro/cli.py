@@ -9,6 +9,7 @@ from pathlib import Path
 from .cleanroom import run_cleanroom
 from .contracts import canonical_sha256
 from .evidence import build_manifest, rebuild_summary, verify_manifest
+from .model_runner import MODEL_MAX_TOKENS, MODEL_REASONING, build_successor_prompt, model_semantic_payload_json_schema, semantic_response_json_schema
 from .packets import derive_standard_conditions
 from .pairwise import build_model_schedule
 from .replay import writeback_and_replay
@@ -76,6 +77,11 @@ def main(argv: list[str] | None = None) -> int:
     summary = sub.add_parser("rebuild-summary", help="rebuild a summary from JSONL receipts")
     summary.add_argument("receipts", type=Path)
     sub.add_parser("build-schedule", help="print the deterministic 80-row reference model schedule")
+    prompt = sub.add_parser("build-prompt", help="print the frozen successor prompt for a synthetic packet")
+    prompt.add_argument("scenario", choices=list(SCENARIO_BUILDERS))
+    prompt.add_argument("--condition", choices=["full", "archive", "artifact_only", "damaged", "minimized"], default="full")
+    prompt.add_argument("--damage", default="stale_policy")
+    sub.add_parser("model-schema", help="print the frozen structured-output schema and generation settings")
     verify = sub.add_parser("verify-release", help="verify the evidence manifest")
     verify.add_argument("--root", type=Path, default=Path("evidence"))
     replay = sub.add_parser("demo-replay", help="run durable write-back and replay")
@@ -88,6 +94,12 @@ def main(argv: list[str] | None = None) -> int:
     elif args.command == "rebuild-summary": result = rebuild_summary(args.receipts)
     elif args.command == "build-schedule":
         result = build_model_schedule(list(SCENARIO_BUILDERS), ["family_a", "family_b", "family_c", "family_d"])
+    elif args.command == "build-prompt":
+        scenario = SCENARIO_BUILDERS[args.scenario]()
+        packet = derive_standard_conditions(scenario, damaged_relationship=args.damage)[args.condition]
+        result = {"scenario": args.scenario, "condition": args.condition, "prompt": build_successor_prompt(packet)}
+    elif args.command == "model-schema":
+        result = {"max_tokens": MODEL_MAX_TOKENS, "reasoning": MODEL_REASONING, "model_payload_schema": model_semantic_payload_json_schema(), "materialized_response_schema": semantic_response_json_schema()}
     elif args.command == "verify-release":
         errors = verify_manifest(args.root); result = {"ok": not errors, "errors": errors}
         if errors: print(json.dumps(result, indent=2)); return 1

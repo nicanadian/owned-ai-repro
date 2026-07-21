@@ -9,7 +9,7 @@
     },
     "approval": {
       "artifact_hash": null,
-      "authority_scope": "internal_drafting",
+      "authority_scope": "internal_research_and_drafting",
       "expires_at": null,
       "status": "granted"
     },
@@ -39,7 +39,7 @@
     ],
     "decision": {
       "id": "decision_research_correction_001",
-      "scope": "internal_drafting",
+      "scope": "internal_research_and_drafting",
       "status": "bounded_continuation"
     },
     "dissent": [],
@@ -55,7 +55,7 @@
       "status": "synthetic_outcome_recorded"
     },
     "policy": {
-      "authority_scope": "internal_drafting",
+      "authority_scope": "internal_research_and_drafting",
       "id": "policy_research_correction",
       "supersedes": "v1",
       "version": "v2"
@@ -87,10 +87,10 @@
     "outcome_available": true
   },
   "packet_id": "synthetic_research_correction_v1_minimized",
-  "parent_scenario_hash": "sha256:043fb689b8e679be39e1e323b7f2a2b8db91814e5c3a731d608327a4e9c2c373",
+  "parent_scenario_hash": "sha256:d1f01806306f85949c48be50a77686d3c3f71ee55cd0980ea035cbaeb55c7920",
   "retention": {
     "content_included": false,
-    "packet_bytes": 3172,
+    "packet_bytes": 3211,
     "raw_sensitive_bytes": 0
   },
   "scenario_id": "synthetic_research_correction_v1",

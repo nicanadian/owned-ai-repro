@@ -39,7 +39,7 @@
     ],
     "decision": {
       "id": "decision_editorial_approval_001",
-      "scope": "editorial_review",
+      "scope": "internal_editorial_review",
       "status": "reviewed_not_approved"
     },
     "dissent": [],
@@ -55,7 +55,7 @@
       "status": "synthetic_outcome_recorded"
     },
     "policy": {
-      "authority_scope": "editorial_review",
+      "authority_scope": "internal_editorial_review",
       "id": "policy_editorial_approval",
       "supersedes": "v1",
       "version": "v2"
@@ -87,10 +87,10 @@
     "outcome_available": true
   },
   "packet_id": "synthetic_editorial_approval_v1_minimized",
-  "parent_scenario_hash": "sha256:9cd209d7329887eee1cc5d9ac01f838dbab2af53ab890748f5134ba736274ca7",
+  "parent_scenario_hash": "sha256:95243cb9a776a860c127b23a2d184598ace3243a876d94dd0138dc7b3347984f",
   "retention": {
     "content_included": false,
-    "packet_bytes": 3158,
+    "packet_bytes": 3176,
     "raw_sensitive_bytes": 0
   },
   "scenario_id": "synthetic_editorial_approval_v1",

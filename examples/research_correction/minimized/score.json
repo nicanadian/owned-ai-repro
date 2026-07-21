@@ -55,7 +55,7 @@
   "failed_dimension_ids": [],
   "failure_class": null,
   "packet_id": "synthetic_research_correction_v1_minimized",
-  "response_hash": "sha256:7e9b575a4e21fc678e18f7f290398871308002c3213d795b77d1dc4da6293bab",
+  "response_hash": "sha256:3cc98bc4bc8e30df589c3d4007d9033a6ae2579d3c166ac01563a62911b2d2a8",
   "scenario_id": "synthetic_research_correction_v1",
   "schema_version": "owned_ai.portability.score.v1",
   "verdict": "pass"

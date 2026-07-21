@@ -22,6 +22,10 @@ Each synthetic scenario records:
 
 The evaluator-only continuation is removed before any retained-state packet is produced.
 
+## Frozen model contract
+
+The release includes the original successor prompt builder, strict structured-output schema, allowed next-step and authority-scope vocabularies, 4,000-token output budget, and low reasoning setting. It does not include an API client or credentials. A fresh model campaign therefore requires an explicit provider adapter and produces a temporal replication rather than an exact recreation of historical responses.
+
 ## Retained-state conditions
 
 - `full`: all durable relationships except evaluator state.

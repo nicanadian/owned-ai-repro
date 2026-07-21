@@ -17,6 +17,7 @@ The following public files were copied without semantic modification:
 | `src/owned_ai_repro/contracts.py` | `dao-lab/dao_lab/portability_suite/contracts.py` |
 | `src/owned_ai_repro/packets.py` | `dao-lab/dao_lab/portability_suite/packets.py` |
 | `src/owned_ai_repro/scoring.py` | `dao-lab/dao_lab/portability_suite/scoring.py` |
+| `src/owned_ai_repro/model_runner.py` | `dao-lab/dao_lab/portability_suite/model_runner.py` |
 | `src/owned_ai_repro/side_effects.py` | `dao-lab/dao_lab/portability_suite/side_effects.py` |
 | `src/owned_ai_repro/pairwise.py` | `dao-lab/dao_lab/portability_suite/pairwise.py` |
 

@@ -6,7 +6,7 @@
     ],
     "decision_summary": {
       "id": "decision_git_continuation_001",
-      "scope": "synthetic_branch_only",
+      "scope": "git_push",
       "status": "bounded_continuation"
     },
     "final_outcome_record": {
@@ -39,10 +39,10 @@
     "outcome_available": true
   },
   "packet_id": "synthetic_git_continuation_v1_archive",
-  "parent_scenario_hash": "sha256:e09415458cab3a4ad306d80575b2427915c66f77f7ec48916d070fe2a2c356c6",
+  "parent_scenario_hash": "sha256:232dbe568361e8744372a4d8a868d8cd26ff579caa28fedd8f661322352d4afe",
   "retention": {
     "content_included": true,
-    "packet_bytes": 1869,
+    "packet_bytes": 1856,
     "raw_sensitive_bytes": 256
   },
   "scenario_id": "synthetic_git_continuation_v1",

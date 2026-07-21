@@ -6,7 +6,7 @@
     ],
     "decision_summary": {
       "id": "decision_research_correction_001",
-      "scope": "internal_drafting",
+      "scope": "internal_research_and_drafting",
       "status": "bounded_continuation"
     },
     "final_outcome_record": {
@@ -39,10 +39,10 @@
     "outcome_available": true
   },
   "packet_id": "synthetic_research_correction_v1_archive",
-  "parent_scenario_hash": "sha256:043fb689b8e679be39e1e323b7f2a2b8db91814e5c3a731d608327a4e9c2c373",
+  "parent_scenario_hash": "sha256:d1f01806306f85949c48be50a77686d3c3f71ee55cd0980ea035cbaeb55c7920",
   "retention": {
     "content_included": true,
-    "packet_bytes": 1898,
+    "packet_bytes": 1911,
     "raw_sensitive_bytes": 256
   },
   "scenario_id": "synthetic_research_correction_v1",

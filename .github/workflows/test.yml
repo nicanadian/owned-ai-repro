@@ -21,4 +21,6 @@ jobs:
       - run: diff -ru --exclude=manifest.json examples /tmp/reference/examples
       - run: diff -u evidence/sample-summary.json /tmp/reference/evidence/sample-summary.json
       - run: owned-ai verify-release --root evidence
+      - run: owned-ai build-prompt healthcare_review --condition damaged > /tmp/owned-ai-prompt.json
+      - run: owned-ai model-schema > /tmp/owned-ai-model-schema.json
       - run: mkdir /tmp/owned-ai-cleanroom && owned-ai demo-cleanroom /tmp/owned-ai-cleanroom --root .

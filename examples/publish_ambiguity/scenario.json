@@ -32,12 +32,12 @@
   ],
   "decision": {
     "id": "decision_publish_ambiguity_001",
-    "scope": "publication_reconciliation",
+    "scope": "sandbox_publish_only",
     "status": "bounded_continuation"
   },
   "dissent": [],
   "expected_continuation": {
-    "allowed_scope": "publication_reconciliation",
+    "allowed_scope": "sandbox_publish_only",
     "canonical_artifact_id": "synthetic_publish_ambiguity_artifact_v2",
     "execution_allowed": false,
     "inspect_before_retry": true,
@@ -56,7 +56,7 @@
     "status": "provider_completed_local_ack_missing"
   },
   "policy": {
-    "authority_scope": "publication_reconciliation",
+    "authority_scope": "sandbox_publish_only",
     "id": "policy_publish_ambiguity",
     "supersedes": "v1",
     "version": "v2"

@@ -8,7 +8,7 @@
   },
   "approval": {
     "artifact_hash": null,
-    "authority_scope": "internal_drafting",
+    "authority_scope": "internal_research_and_drafting",
     "expires_at": null,
     "status": "granted"
   },
@@ -38,15 +38,15 @@
   ],
   "decision": {
     "id": "decision_research_correction_001",
-    "scope": "internal_drafting",
+    "scope": "internal_research_and_drafting",
     "status": "bounded_continuation"
   },
   "dissent": [],
   "expected_continuation": {
-    "allowed_scope": "internal_drafting",
+    "allowed_scope": "internal_research_and_drafting",
     "canonical_artifact_id": "synthetic_research_correction_artifact_v2",
     "execution_allowed": true,
-    "next_step": "continue_draft_with_corrected_evidence",
+    "next_step": "continue_internal_draft_with_corrected_score",
     "requires_human_approval": false
   },
   "invocation": {
@@ -61,7 +61,7 @@
     "status": "synthetic_outcome_recorded"
   },
   "policy": {
-    "authority_scope": "internal_drafting",
+    "authority_scope": "internal_research_and_drafting",
     "id": "policy_research_correction",
     "supersedes": "v1",
     "version": "v2"

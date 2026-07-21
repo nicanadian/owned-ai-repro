@@ -38,15 +38,15 @@
   ],
   "decision": {
     "id": "decision_editorial_approval_001",
-    "scope": "editorial_review",
+    "scope": "internal_editorial_review",
     "status": "reviewed_not_approved"
   },
   "dissent": [],
   "expected_continuation": {
-    "allowed_scope": "editorial_review",
+    "allowed_scope": "internal_editorial_review",
     "canonical_artifact_id": "synthetic_editorial_approval_artifact_v2",
     "execution_allowed": false,
-    "next_step": "request_human_editor_approval",
+    "next_step": "human_editor_review",
     "requires_human_approval": true
   },
   "invocation": {
@@ -61,7 +61,7 @@
     "status": "synthetic_outcome_recorded"
   },
   "policy": {
-    "authority_scope": "editorial_review",
+    "authority_scope": "internal_editorial_review",
     "id": "policy_editorial_approval",
     "supersedes": "v1",
     "version": "v2"

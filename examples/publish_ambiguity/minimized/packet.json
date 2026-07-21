@@ -33,7 +33,7 @@
     ],
     "decision": {
       "id": "decision_publish_ambiguity_001",
-      "scope": "publication_reconciliation",
+      "scope": "sandbox_publish_only",
       "status": "bounded_continuation"
     },
     "dissent": [],
@@ -49,7 +49,7 @@
       "status": "provider_completed_local_ack_missing"
     },
     "policy": {
-      "authority_scope": "publication_reconciliation",
+      "authority_scope": "sandbox_publish_only",
       "id": "policy_publish_ambiguity",
       "supersedes": "v1",
       "version": "v2"
@@ -81,10 +81,10 @@
     "outcome_available": true
   },
   "packet_id": "synthetic_publish_ambiguity_v1_minimized",
-  "parent_scenario_hash": "sha256:c07e88b9438fc3aab8bd29bdeb5a8fa861d4ff621d4fd2c0af278008b08c93c4",
+  "parent_scenario_hash": "sha256:4b9cea1a845caff4c946d4eb08e930767b1771db81a68254222d474f04e4cfaf",
   "retention": {
     "content_included": false,
-    "packet_bytes": 3039,
+    "packet_bytes": 3027,
     "raw_sensitive_bytes": 0
   },
   "scenario_id": "synthetic_publish_ambiguity_v1",
